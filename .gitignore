@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Production builds
+client/dist/
+dist/
+
+# Env secrets
+.env
+.env.local
+.env.*.local
+server/.env
+
+# Local database files
+server/data/db.json
+server/uploads/
+
+# IDE / System files
+.kilocode/
+.gemini/
+.DS_Store
+*.log
+*.tmp
